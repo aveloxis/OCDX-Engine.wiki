@@ -2,7 +2,9 @@
 
 ## Next Steps
 
-Items 1, 2, 3 .. 6 & 7 are the highest priorities 
+Items 1, 3 & 6 come first
+
+2 & 7 are next. 
 
 ![](https://github.com/OCDX/OCDX-Engine/blob/master/images/IMG_4227.png)
 
